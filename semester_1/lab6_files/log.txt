@@ -1,0 +1,23 @@
+21.12.2026 18:49:35 | opening file "input.txt"
+21.12.2026 18:49:35 | file "input.txt" has been opened successfully
+21.12.2026 18:49:35 | opening file "output.txt"
+21.12.2026 18:49:35 | file "output.txt" has been opened successfully
+21.12.2026 18:49:42 | delimiters have been entered
+21.12.2026 18:49:42 | reading lines from "input.txt"
+21.12.2026 18:49:42 | got line: "I love you, C++!"
+21.12.2026 18:49:42 | result: "C++ you love, I!"
+21.12.2026 18:49:42 | result written to output.txt
+21.12.2026 18:49:42 | got line: "Hello, world!"
+21.12.2026 18:49:42 | result: "world, Hello!"
+21.12.2026 18:49:42 | result written to output.txt
+21.12.2026 18:49:42 | got line: "One two three four."
+21.12.2026 18:49:42 | result: "four three two One."
+21.12.2026 18:49:42 | result written to output.txt
+21.12.2026 18:49:42 | got line: "Programming is very interesting."
+21.12.2026 18:49:42 | result: "interesting very is Programming."
+21.12.2026 18:49:42 | result written to output.txt
+21.12.2026 18:49:42 | got line: "A,b;c.d!e?f"
+21.12.2026 18:49:42 | result: "f,e.d!b;c?A"
+21.12.2026 18:49:42 | result written to output.txt
+21.12.2026 18:49:42 | input.txt and output.txt have been closed
+21.12.2026 18:49:42 | program has ended with code 0
